@@ -29,8 +29,10 @@
 
 ## 📚 Selected Research
 
+*† Project Leader*
+
 - **SkyCUA: Towards Real-Time Computer-Use Agents**  
-  Yuhan Guo, **Pengfei Wang**†, Qiankun Shi†, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng *(† Project Leaders)*  
+  Yuhan Guo, **Pengfei Wang**†, Qiankun Shi†, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng  
   *arXiv 2026* | [Paper](https://huggingface.co/papers/2612.48821) | [Homepage](https://accio-org.github.io/SkyCUA/) | [Hugging Face](https://huggingface.co/collections/Accio-Lab/skycua) | [Code](https://github.com/Accio-org/SkyCUA) [![GitHub stars](https://img.shields.io/github/stars/Accio-org/SkyCUA.svg?style=flat&color=brightgreen&label=Stars)](https://github.com/Accio-org/SkyCUA)
 
 - **Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling**  

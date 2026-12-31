@@ -11,7 +11,7 @@
 
 ## 📰 News
 
-- 2026.12: ⚡ Our team at [Accio](https://www.accio.com/) released [SkyCUA](https://accio-org.github.io/SkyCUA/#demos), an open-source framework for real-time computer-use agents that act fast and reason when needed.
+- 2026.12: ⚡ We’ve open-sourced [SkyCUA](https://huggingface.co/papers/2612.48821), [Accio](https://www.accio.com/)’s framework for computer-use agents that act in real time and reason when needed.
 - 2026.07: ✨ I joined the [Accio](https://www.accio.com/) team at Alibaba Group. I’m deeply grateful for my rewarding journey at Ant Group and for everyone I had the privilege of working with during my time there. Excited for this new chapter!
 - 2025.09: 🏆 We have achieved **#1 Rank** on the challenging Text-to-SQL leaderboard [BIRD leaderboard](https://bird-bench.github.io/) with **81.67%** execution accuracy!  
 
@@ -35,7 +35,7 @@
 
 - **Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling**  
   **Pengfei Wang**, Baolin Sun, Xuemei Dong, Yaxun Dai, Hongwei Yuan, Mengdie Chu, Yingqi Gao, Xiang Qi, Peng Zhang, Ying Yan  
-  *Technical Report* | [Paper](https://arxiv.org/abs/2509.24403) | [Code](https://github.com/antgroup/Agentar-Scale-SQL) [![GitHub stars](https://img.shields.io/github/stars/antgroup/Agentar-Scale-SQL.svg?style=flat&color=brightgreen)](https://github.com/antgroup/Agentar-Scale-SQL)
+  *Technical Report* | [Paper](https://arxiv.org/abs/2509.24403) | [Code](https://github.com/antgroup/Agentar-Scale-SQL) [![GitHub stars](https://img.shields.io/github/stars/antgroup/Agentar-Scale-SQL.svg?style=flat&color=brightgreen)](https://github.com/antgroup/Agentar-Scale-SQL) | [Hugging Face](https://huggingface.co/collections/antgroup/agentar-scale-sql)
 
 - **Every Step Counts: Step-Level Credit Assignment for Tool-Integrated Text-to-SQL**  
   Yaxun Dai, Baolin Sun, Junying Wang, **Pengfei Wang**, Yingqi Gao, Xuemei Dong, Mengdie Chu, Xiang Qi, Pingfu Chao<br>

@@ -29,7 +29,7 @@
 
 ## 📚 Selected Research
 
-*† Project Leader*
+† Project Leader
 
 - **SkyCUA: Towards Real-Time Computer-Use Agents**  
   Yuhan Guo, **Pengfei Wang**†, Qiankun Shi†, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng  

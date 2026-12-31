@@ -11,6 +11,7 @@
 
 ## 📰 News
 
+- 2026.12: ⚡ Our team at [Accio](https://www.accio.com/) released [SkyCUA](https://accio-org.github.io/SkyCUA/#demos), an open-source framework for real-time computer-use agents that act fast and reason when needed.
 - 2026.07: ✨ I joined the [Accio](https://www.accio.com/) team at Alibaba Group. I’m deeply grateful for my rewarding journey at Ant Group and for everyone I had the privilege of working with during my time there. Excited for this new chapter!
 - 2025.09: 🏆 We have achieved **#1 Rank** on the challenging Text-to-SQL leaderboard [BIRD leaderboard](https://bird-bench.github.io/) with **81.67%** execution accuracy!  
 
@@ -27,6 +28,10 @@
 ---
 
 ## 📚 Selected Research
+
+- **SkyCUA: Towards Real-Time Computer-Use Agents**  
+  Yuhan Guo, **Pengfei Wang**†, Qiankun Shi†, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng *(† Project Leaders)*  
+  *arXiv 2026* | [Paper](https://huggingface.co/papers/2612.48821) | [Code](https://github.com/Accio-org/SkyCUA) [![GitHub stars](https://img.shields.io/github/stars/Accio-org/SkyCUA.svg?style=flat&color=brightgreen&label=Stars)](https://github.com/Accio-org/SkyCUA) | [Homepage](https://accio-org.github.io/SkyCUA/) | [Hugging Face](https://huggingface.co/collections/Accio-Lab/skycua)
 
 - **Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling**  
   **Pengfei Wang**, Baolin Sun, Xuemei Dong, Yaxun Dai, Hongwei Yuan, Mengdie Chu, Yingqi Gao, Xiang Qi, Peng Zhang, Ying Yan  

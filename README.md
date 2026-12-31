@@ -11,7 +11,7 @@
 
 ## 📰 News
 
-- 2026.12: ⚡ We’ve open-sourced [SkyCUA](https://huggingface.co/papers/2612.48821) to help computer-use agents act in real time and reason when needed.
+- 2026.12: ⚡ We’ve open-sourced [SkyCUA](https://huggingface.co/papers/2612.48821) for **real-time computer use**. It lets agents react as the screen changes and reason through complex decisions.
 - 2026.07: ✨ I joined the [Accio](https://www.accio.com/) team at Alibaba Group. I’m deeply grateful for my rewarding journey at Ant Group and for everyone I had the privilege of working with during my time there. Excited for this new chapter!
 - 2025.09: 🏆 We have achieved **#1 Rank** on the challenging Text-to-SQL leaderboard [BIRD leaderboard](https://bird-bench.github.io/) with **81.67%** execution accuracy!  
 
